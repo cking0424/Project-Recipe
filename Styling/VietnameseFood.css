@@ -139,6 +139,16 @@
 }
 
 /*Styling Favorites*/
+#FavoriteHeader {
+    border: 4px solid green;
+    border-radius: 10px;
+
+    background-color: lightgreen;
+
+    margin-left: 40%;
+    margin-right: 40%;
+}
+
 .results {
     display: flex;
     flex-direction: row;
