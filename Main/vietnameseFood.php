@@ -36,6 +36,7 @@
 <head>
     <html lang="en">
     <link href="../Styling/VietnameseFood.css" rel="stylesheet">
+    <link href="../Styling/Fonts.css" rel="Stylesheet">
     <script type="text/javascript" src="../JavaScript/VietnameseFood.js" defer>
     </script>
 
