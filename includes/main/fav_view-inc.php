@@ -83,6 +83,8 @@ function check_favorite_errors() {
 function render_fav_already() {
     if (isset($_SESSION['already_favorited'])) {
         echo $_SESSION['already_favorited'];
+    } else {
+        echo 'Favorite';
     }
 
 }
