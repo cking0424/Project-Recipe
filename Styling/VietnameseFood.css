@@ -83,7 +83,7 @@ span.stretch2 {
 .TopNav div h1 {
     font-size: 48px;
     text-align: left;
-    
+
     min-width: 600px;
 }
 
@@ -345,6 +345,27 @@ span.stretch2 {
 
     cursor: pointer;
 }
+#Favorited {
+    position: relative;
+
+    inset-block-start: 103%;
+    inset-inline-start: 75%;
+
+    z-index: 500;
+
+    background-color: palevioletred;
+    color: white;
+    padding: 4px 8px;
+    margin: 4px;
+
+    border: none;
+    border-radius: 3px;
+
+    text-align: center;
+
+    cursor: pointer;
+}
+
 .container #Remove {
     position: relative;
     
@@ -410,6 +431,9 @@ span.stretch2 {
     background-color: seagreen;
 }
 #Favorite:hover {
-    background: palevioletred;
+    background-color: palevioletred;
+}
+#Favorited:hover {
+    background-color: pink;
 }
 
