@@ -39,6 +39,14 @@
     <script type="text/javascript" src="../JavaScript/VietnameseFood.js" defer>
     </script>
 
+    <!--FONTS-->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cherry+Bomb+One&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Chewy&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Huninn&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Sofia">
+
 </head>
 
 <body>
@@ -47,24 +55,24 @@
 
         <div class="TopNav">
             <div><img src="wow"></div>
-            <div><h1>SnapGredients</h1></div>
+            <div><h1 class="sofia">SnapGredients</h1></div>
             <div href="N/A">
-                <a id="NavHome" href="Website Recipe Transcriber.php">Home</a>
+                <a class="huninn" id="NavHome" href="Website Recipe Transcriber.php"><span class="stretch">Home</span></a>
             </div>
             <div>
-                <a id="Ben" href="Recommended.html">Chinese</a>
+                <a class="huninn" id="Ben" href="Recommended.html"><span class="stretch">Chinese</span></a>
             </div>
             <div>
-                <a id="Chand" href="myrecipe.html">Mediterranean</a>
+                <a class="huninn" id="Chand" href="myrecipe.html"><span class="stretch2">Mediterranean</span></a>
             </div>
             <div>
-                <a id="Max" href="vietnameseFood.php">Vietnamese</a>
+                <a class="huninn" id="Max" href="vietnameseFood.php"><span class="stretch">Vietnamese</span></a>
             </div>
             <div>
-                <a id="Sydney" href="Contact_Page.html">American</a>
+                <a class="huninn" id="Sydney" href="Contact_Page.html"><span class="stretch">American</span></a>
             </div>
             <div>
-                <a id="Sign" href="Signup.php">Signup/Login</a>
+                <a class="huninn" id="Sign" href="Signup.php"><span class="stretch2">Signup/Login</span></a>
             </div>
         </div>
                 
@@ -83,9 +91,9 @@
             </form>
             
             <div class="container">
-                <h4><b><?= $mainCourse?></b></h4>
-                <p><?= $mainDesc?></p>
-                <a href="<?= $mainLink ?>">Link</a>
+                <h4 class="chewy"><b><?= $mainCourse?></b></h4>
+                <p class="huninn"><?= $mainDesc?></p>
+                <a class="huninn" href="<?= $mainLink ?>">Link</a>
             </div>
         </div>
 
@@ -100,9 +108,9 @@
             </form>
 
             <div class="container">
-                <h4><b><?= $side?></b></h4>
-                <p><?= $sideDesc?></p>
-                <a href="<?= $sideLink ?>">Link</a>
+                <h4 class="chewy"><b><?= $side?></b></h4>
+                <p class="huninn"><?= $sideDesc?></p>
+                <a class="huninn" href="<?= $sideLink ?>">Link</a>
             </div>
         </div>
         
@@ -117,22 +125,22 @@
             </form>
 
             <div class="container">
-                <h4><b><?= $drink?></b></h4>
-                <p><?= $drinkDesc?></p>
-                <a href="<?= $drinkLink ?>">Link</a>
+                <h4 class="chewy"><b><?= $drink?></b></h4>
+                <p class="huninn"><?= $drinkDesc?></p>
+                <a class="huninn" href="<?= $drinkLink ?>">Link</a>
             </div>
         </div>
 
         <div class="Control_Buttons">
             <form class="randomizer" action="vietnameseFood.php" method="post">
-                <button id="Randomizer">Randomize All</button><br>
+                <button class="chewy" id="Randomizer">Randomize All</button><br>
             </form>
             <br>
             <?php check_favorite_errors(); ?>
         </div>
     </div>
 
-    <h1 id="HeaderSelect">Favorites</h1>
+    <h1 class="sofia" id="HeaderSelect">Favorites</h1>
 
     <div class="results">
         <?php render_favorites($pdo) ?>
