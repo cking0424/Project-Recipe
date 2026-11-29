@@ -81,7 +81,7 @@ require_once '../includes/login/login_view-inc.php';
     </div>
     <div class="rand_website"> 
         <form class="rand_web" action="../includes/main/random_website-inc.php" method="post">
-                <button class="huninn" id="Randomizer">Randomise Cuisine!</button><br>
+                <button class="huninn" id="Randomizer">Randomize Cuisine!</button><br>
             </form>
     </div>
 
