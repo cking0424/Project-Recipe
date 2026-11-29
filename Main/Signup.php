@@ -12,6 +12,7 @@
     <title>Signup Page</title>
 
     <link href="../Styling/LogInPage.css" rel="stylesheet">
+    <link href="../Styling/topnav.css" rel="Stylesheet">
     <link href="../Styling/Fonts.css" rel="Stylesheet">
 
     <!--FONTS-->
