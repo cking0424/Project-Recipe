@@ -58,3 +58,9 @@ function is_already_favorite(object $pdo, int $dish_id, int $user_id, string $ta
 function get_user_fav_table(object $pdo, int $user_id) {
         get_user_favorite_db($pdo, $user_id);
 }
+
+function unset_favorite_already() {
+    if (isset($_SESSION['already_favorited'])) {
+        unset($_SESSION['already_favorited']);
+    }
+}
