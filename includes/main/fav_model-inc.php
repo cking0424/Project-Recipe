@@ -93,6 +93,25 @@ function get_user_favorite_db(object $pdo, int $user_id) {
     $_SESSION['user_favorites'] = $result;
 }
 
+function is_already_favorited(object $pdo, int $user_id, int $dish_id, string $tableName) {
+    if (isset($_SESSION['user_id'])) {
+        $query = "SELECT dish_id FROM favorites WHERE dish_id = :dish_id AND courseType = :tableName AND user_id = :user_id;";
+        $stmt = $pdo->prepare($query);
+        $stmt->bindParam(":dish_id", $dish_id);
+        $stmt->bindParam(":tableName", $tableName);
+        $stmt->bindParam(":user_id", $user_id);
+        $stmt->execute();
+
+        $result = $stmt->fetch(PDO::FETCH_ASSOC);
+
+        if ($result) {
+            $_SESSION['already_favorited'] = 'Favorited';
+        } else {
+            $_SESSION['already_favorited'] = 'Favorite';
+        }
+    }
+}
+
 function set_user_favorite(object $pdo, array $infoPacket) {
             $query = "INSERT INTO favorites (username, dish_id, courseType, user_id) VALUES (:username, :dish_id, :courseType, :user_id);";
             $stmt = $pdo->prepare($query);
