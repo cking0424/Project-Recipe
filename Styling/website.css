@@ -113,8 +113,7 @@ span.stretch2 {
 
 /*Styling Header*/
 .TopNav div h1 {
-    font-family: "Sofia", sans-serif;
-    font-size: 64px;
+    font-size: 48px;
     text-align: left;
 
     min-width: 600px;
@@ -252,6 +251,31 @@ span.stretch2 {
     opacity: 100%;
 
 }
+
+/*Stying Random Cuisine Button*/
+.rand_website {
+    display: flex;
+    flex-direction: column;
+
+    padding-top: 50px;
+
+    border: 3px solid transparent;
+}
+.rand_web button {
+    border: 6px solid green;
+    border-radius: 10px;
+    background-color: lightgreen;
+
+    font-size: 36px;
+
+    padding: 20px 70px 20px 70px;
+}
+.rand_web button:hover {
+    animation-name: colorFade;
+    animation-duration: 0.25s;
+    animation-fill-mode: forwards;
+}
+
 
 /*Styling for login status*/
 .login_status {
