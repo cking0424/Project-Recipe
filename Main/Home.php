@@ -1,6 +1,7 @@
 <?php
 require_once '../includes/config.php';
 require_once '../includes/login/login_view-inc.php';
+
 ?>
 
 <!DOCTYPE html>
@@ -23,7 +24,7 @@ require_once '../includes/login/login_view-inc.php';
             <div><img src="wow"></div>
             <div><h1 class="sofia">SnapGredients</h1></div>
             <div href="N/A">
-                <a class="huninn" id="NavHome" href="Website Recipe Transcriber.php"><span class="stretch">Home</span></a>
+                <a class="huninn" id="NavHome" href="Home.php"><span class="stretch">Home</span></a>
             </div>
             <div>
                 <a class="huninn" id="Ben" href="Recommended.html"><span class="stretch">Chinese</span></a>
@@ -79,7 +80,7 @@ require_once '../includes/login/login_view-inc.php';
     </div>
     </div>
     <div class="rand_website"> 
-        <form class="rand_web" action="random_website-inc.php" method="post">
+        <form class="rand_web" action="../includes/main/random_website-inc.php" method="post">
                 <button class="huninn" id="Randomizer">Randomise Cuisine!</button><br>
             </form>
     </div>
