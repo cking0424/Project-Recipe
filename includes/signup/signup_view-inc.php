@@ -9,12 +9,12 @@ function check_signup_errors() {
         echo "<br>";
 
         foreach ($errors as $error) {
-            echo '<p class="form-error">' . $error . '</p>';
+            echo '<p class="form-error huninn">' . $error . '</p>';
         }
 
         unset($_SESSION['errors_signup']);
     } else if (isset($_GET["signup"]) && $_GET["signup"] === "success") {
-        echo '<p class="form-success">Signup success!</p>';
+        echo '<p class="form-success huninn">Signup success!</p>';
     }
 }
 
@@ -23,27 +23,27 @@ function check_signup_data() {
     
     if (isset($_SESSION["signup_data"]["username"]) && !isset($_SESSION["errors_signup"]["username_taken"])) {
         echo '<div>';
-        echo '<input type="text" name="username" placeholder="Username" value="'.$_SESSION["signup_data"]["username"].'">';
+        echo '<input class="huninn" type="text" name="username" placeholder="Username" value="'.$_SESSION["signup_data"]["username"].'">';
         echo '</div>';
         
     } else {
         echo '<div>';
-        echo '<input type="text" name="username" placeholder="Username">';
+        echo '<input class="huninn" type="text" name="username" placeholder="Username">';
         echo '</div>';
     }
     
     echo '<div>';
-    echo '<input type="password" name="pwd" placeholder="Password">';
+    echo '<input class="huninn" type="password" name="pwd" placeholder="Password">';
     echo '</div>';
 
     if (isset($_SESSION["signup_data"]["email"]) && !isset($_SESSION["errors_signup"]["email_used"]) && !isset($_SESSION["errors_signup"]["invalid_email"])) {
         echo '<div>';
-        echo '<input type="text" name="email" placeholder="E-Mail" value="'.$_SESSION["signup_data"]["email"].'">';
+        echo '<input class="huninn" type="text" name="email" placeholder="E-Mail" value="'.$_SESSION["signup_data"]["email"].'">';
         echo '</div>';
         
     } else {
         echo '<div>';
-        echo '<input type="text" name="email" placeholder="E-Mail">';
+        echo '<input class="huninn" type="text" name="email" placeholder="E-Mail">';
         echo '</div>';
     }
 }
