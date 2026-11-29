@@ -6,6 +6,14 @@ require_once '../includes/login/login_view-inc.php';
 <!DOCTYPE html>
 <html lang="en">
 <link href="../Styling/website.css" rel="Stylesheet">
+
+<!--FONTS-->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cherry+Bomb+One&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Chewy&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Huninn&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Sofia">
 <body>
     <?php output_username() ?>
     <header>
@@ -14,22 +22,22 @@ require_once '../includes/login/login_view-inc.php';
             <div><img src="wow"></div>
             <div><h1>SnapGredients</h1></div>
             <div href="N/A">
-                <a id="NavHome" href="Website Recipe Transcriber.php">Home</a>
+                <a class="huninn" id="NavHome" href="Website Recipe Transcriber.php"><span class="stretch">Home</span></a>
             </div>
             <div>
-                <a id="Ben" href="Recommended.html">Chinese</a>
+                <a class="huninn" id="Ben" href="Recommended.html"><span class="stretch">Chinese</span></a>
             </div>
             <div>
-                <a id="Chand" href="myrecipe.html">Mediterranean</a>
+                <a class="huninn" id="Chand" href="myrecipe.html"><span class="stretch2">Mediterranean</span></a>
             </div>
             <div>
-                <a id="Max" href="vietnameseFood.php">Vietnamese</a>
+                <a class="huninn" id="Max" href="vietnameseFood.php"><span class="stretch">Vietnamese</span></a>
             </div>
             <div>
-                <a id="Sydney" href="Contact_Page.html">American</a>
+                <a class="huninn" id="Sydney" href="Contact_Page.html"><span class="stretch">American</span></a>
             </div>
             <div>
-                <a id="Sign" href="Signup.php">Signup/Login</a>
+                <a class="huninn" id="Sign" href="Signup.php"><span class="stretch2">Signup/Login</span></a>
             </div>
         </div>
                 
@@ -43,30 +51,29 @@ require_once '../includes/login/login_view-inc.php';
 
     <div class="Information">
         <div>
-            <img id="InfoFoodImg" src="N/A" alt="Delicious Looking Food">
+            <img id="InfoFoodImg" src="../Images/pho.png" alt="Delicious Looking Food" width=100%>
         </div>
         <div id="Nested-Info">
-            <div><h1>About the Website</h1></div>
-            <div><p id="FirstP">
-                Our website was created with the purpose of solving <strong>one specific issue:</strong>
-                 Having hundreds of recipies saved on our phones but not remembering all 
-                 the ingredients we need for them. If you're here I'm sure you've faced a
-                  similar dilemma, you're at the store and remember about a recipe you saw
-                 on <strong>Tiktok, Instagram, or Youtube</strong> but can't for the life of you remember 
-                 how expensive it would be or the ingredients at all. This is what our 
-                 website aims to solve: <strong>A single place to save all your recipies and costs 
-                 so that you can finally make those recipies you've been meaning to for years.</strong>
+            <div><h1 class="cherrybomb">About the Website</h1></div>
+            <div><p class="huninn" id="FirstP">
+                A simple website with the purpose of bailing you out when you have no idea what to eat! If you've ever struggled
+                to figure out what kind of meal you'd like to cook then this website was made for you, simply click on one of the
+                tabs and you'll get three completely randomized courses.
             </p></div>
         </div>
         <div>
-            <img src="N/A" alt="bigpicture">
+            <img id="earth" src="../Images/earth.png" alt="bigpicture" width=125%>
         </div>
         <div>
-            <img src="N/A" alt="Different Social Media Logos">
+            <img id="FoodImg2" src="../Images/bahnmi.png" alt="More delicious food" width=100%>
         </div>
         <div id="Nested-Info">
-            <div><h1>How Does It Work</h1></div>
-            <div><p id="SecondP">Yay more Placeholder</p></div>
+            <div><h1 class="cherrybomb">How Does It Work</h1></div>
+            <div><p class="huninn" id="SecondP">
+                It's quite simple, there is a curated database that we select dishes from depending on which cuisine you'd like to indulge in. From there 3
+                random courses are chosen, 1 for a main course, 1 for a side, and 1 drink. From there it shows you everything you'd need to know, the name, 
+                a simple description, and a link to the dish's recipe.
+            </p></div>
         </div>
     </div>
     </div>
