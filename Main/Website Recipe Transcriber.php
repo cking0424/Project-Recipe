@@ -21,7 +21,7 @@ require_once '../includes/login/login_view-inc.php';
 
         <div class="TopNav">
             <div><img src="wow"></div>
-            <div><h1>SnapGredients</h1></div>
+            <div><h1 class="sofia">SnapGredients</h1></div>
             <div href="N/A">
                 <a class="huninn" id="NavHome" href="Website Recipe Transcriber.php"><span class="stretch">Home</span></a>
             </div>
@@ -77,6 +77,11 @@ require_once '../includes/login/login_view-inc.php';
             </p></div>
         </div>
     </div>
+    </div>
+    <div class="rand_website"> 
+        <form class="rand_web" action="random_website-inc.php" method="post">
+                <button class="huninn" id="Randomizer">Randomise Cuisine!</button><br>
+            </form>
     </div>
 
     
