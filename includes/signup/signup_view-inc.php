@@ -6,18 +6,26 @@ function check_signup_errors() {
     if (isset($_SESSION['errors_signup'])) {
         $errors = $_SESSION['errors_signup'];
 
-        echo "<br>";
-
         foreach ($errors as $error) {
             echo '<p class="form-error huninn">' . $error . '</p>';
+        }
+        if (count($errors) == 2) {
+            echo '<p>&#8203</p>';
+        } else if (count($errors) == 1) {
+            echo '<p>&#8203</p>';
+            echo '<p>&#8203</p>';
         }
 
         unset($_SESSION['errors_signup']);
     } else if (isset($_GET["signup"]) && $_GET["signup"] === "success") {
         echo '<p class="form-success huninn">Signup success!</p>';
+    } else {
+        echo '<p>&#8203</p>';
+        echo '<p>&#8203</p>';
+        echo '<p>&#8203</p>';
+
     }
 }
-
 function check_signup_data() {
     
     
