@@ -16,7 +16,7 @@ A simple website with curated recipes from select regions from across the world.
 * Launch the XAMPP server manager and run `mySQL database` and `Apache web server`
 * Access `http://localhost/phpmyadmin/` on a web browser
 * Create a new database named `myfirstdatabase` then navigate to the import tab, from there import `myfirstdatabase.sql`
-* Access `http://localhost/FoodRandomizer/Main/Website%20Recipe%20Transcriber.php` in order to access the website
+* Access `http://localhost/FoodRandomizer/Main/Home.php` in order to access the website
 
 ## AI USAGE
 **Recommended Page (HTML & CSS)**
