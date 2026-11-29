@@ -308,7 +308,7 @@ span.stretch2 {
 
 .results a {
     position: relative;
-    inset-block-start: 25px;
+    inset-block-start: 23px;
 }
 
 /*Styling Randomizer buttons*/
@@ -394,7 +394,7 @@ span.stretch2 {
 .login_status {
     position: absolute;
     inset-inline-start: 1%;
-    inset-block-start: 92.5%;
+    inset-block-start: 61%;
 
     padding: 4px;
     border: 3px solid darkgreen;
@@ -436,4 +436,3 @@ span.stretch2 {
 #Favorited:hover {
     background-color: pink;
 }
-
