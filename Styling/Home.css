@@ -101,6 +101,9 @@
 }
 
 /*Stying Random Cuisine Button*/
+.rand_web {
+    text-align: center;
+}
 .rand_website {
     display: flex;
     flex-direction: column;
