@@ -29,7 +29,7 @@
             <div><img src="wow"></div>
             <div><h1 class="sofia">SnapGredients</h1></div>
             <div href="N/A">
-                <a class="huninn" id="NavHome" href="Website Recipe Transcriber.php"><span class="stretch">Home</span></a>
+                <a class="huninn" id="NavHome" href="Home.php"><span class="stretch">Home</span></a>
             </div>
             <div>
                 <a class="huninn" id="Ben" href="Recommended.html"><span class="stretch">Chinese</span></a>
