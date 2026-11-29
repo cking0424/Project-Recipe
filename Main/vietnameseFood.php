@@ -38,11 +38,12 @@
 <!DOCTYPE html>
 <head>
     <html lang="en">
+    <!--STYLESHEETS-->
     <link href="../Styling/VietnameseFood.css" rel="stylesheet">
     <link href="../Styling/topnav.css" rel="Stylesheet">
     <link href="../Styling/Fonts.css" rel="Stylesheet">
-    <script type="text/javascript" src="../JavaScript/VietnameseFood.js" defer>
-    </script>
+    <!--END STYLESHEETS-->
+    <script type="text/javascript" src="../JavaScript/VietnameseFood.js" defer></script>
 
     <!--FONTS-->
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -51,6 +52,7 @@
     <link href="https://fonts.googleapis.com/css2?family=Chewy&display=swap" rel="stylesheet">
     <link href="https://fonts.googleapis.com/css2?family=Huninn&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Sofia">
+    <!--END FONTS-->
 
 </head>
 
