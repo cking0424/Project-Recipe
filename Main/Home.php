@@ -6,9 +6,11 @@ require_once '../includes/login/login_view-inc.php';
 
 <!DOCTYPE html>
 <html lang="en">
+<!--STYLESHEETS-->
 <link href="../Styling/Home.css" rel="Stylesheet">
 <link href="../Styling/topnav.css" rel="Stylesheet">
 <link href="../Styling/Fonts.css" rel="Stylesheet">
+<!--END STYLESHEETS-->
 
 <!--FONTS-->
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -17,6 +19,7 @@ require_once '../includes/login/login_view-inc.php';
 <link href="https://fonts.googleapis.com/css2?family=Chewy&display=swap" rel="stylesheet">
 <link href="https://fonts.googleapis.com/css2?family=Huninn&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Sofia">
+<!--END FONTS-->
 <body>
     <?php output_username() ?>
     <header>
