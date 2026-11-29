@@ -15,15 +15,18 @@
     $mainLink = htmlspecialchars($_SESSION['stored_rand_data']['mainLink']);
     $mainPic = htmlspecialchars($_SESSION['stored_rand_data']['mainPic']);
 
+
     $side = htmlspecialchars($_SESSION['stored_rand_data']['side']);
     $sideDesc = htmlspecialchars($_SESSION['stored_rand_data']['sideDesc']);
     $sideLink = htmlspecialchars($_SESSION['stored_rand_data']['sideLink']);
     $sidePic = htmlspecialchars($_SESSION['stored_rand_data']['sidePic']);
 
+
     $drink = htmlspecialchars($_SESSION['stored_rand_data']['drink']);
     $drinkDesc = htmlspecialchars($_SESSION['stored_rand_data']['drinkDesc']);
     $drinkLink = htmlspecialchars($_SESSION['stored_rand_data']['drinkLink']);
     $drinkPic = htmlspecialchars($_SESSION['stored_rand_data']['drinkPic']);
+
 
     if (isset($_SESSION['user_id'])) {
         $user_id = $_SESSION['user_id'];
@@ -86,9 +89,10 @@
                 <img id="Image" src="<?= $mainPic?>" alt="Vietnamese Main" style="width: 100%;">
             </div>
 
+            <?php is_already_favorited($pdo, $_SESSION['user_id'], $_SESSION['stored_rand_data']['mainID'], "max_main");?>
             <form class="Favorite" action="../includes/main/fav-inc.php" method="post">
                     <input type="hidden" name="fav" value="main">
-                    <button id="Favorite">Favorite</button><br>
+                    <button id="<?php render_fav_already()?>"><?php render_fav_already(); unset_favorite_already();?></button><br>
             </form>
             
             <div class="container">
@@ -103,9 +107,10 @@
                 <img id="Image" src="<?= $sidePic?>" alt="Vietnamese Side" style="width: 100%;">
             </div>
 
+            <?php is_already_favorited($pdo, $_SESSION['user_id'], $_SESSION['stored_rand_data']['sideID'], "max_side");?>
             <form class="Favorite" action="../includes/main/fav-inc.php" method="post">
                     <input type="hidden" name="fav" value="side">
-                    <button id="Favorite">Favorite</button><br>
+                    <button id="<?php render_fav_already()?>"><?php render_fav_already(); unset_favorite_already();?></button><br>
             </form>
 
             <div class="container">
@@ -119,10 +124,11 @@
             <div class="Image">
                 <img id="Image" src="<?= $drinkPic?>" alt="Vietnamese Drink" style="width: 100%">
             </div>
-
+            
+            <?php is_already_favorited($pdo, $_SESSION['user_id'], $_SESSION['stored_rand_data']['drinkID'], "max_drink");?>
             <form class="Favorite" action="../includes/main/fav-inc.php" method="post">
                     <input type="hidden" name="fav" value="drink">
-                    <button id="Favorite" name="Favorite_Side" value="Side">Favorite</button><br>
+                    <button id="<?php render_fav_already()?>" name="Favorite_Side" value="Side"><?php render_fav_already(); unset_favorite_already();?></button><br>
             </form>
 
             <div class="container">
@@ -146,5 +152,5 @@
     <div class="results">
         <?php render_favorites($pdo) ?>
     </div>
-
+    
 </body>
