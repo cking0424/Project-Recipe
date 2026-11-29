@@ -6,6 +6,7 @@ A simple website with curated recipes from select regions from across the world.
 * **SQL database:** An SQL database contains all of the dishes including the ones you've favorited.
 * **Favoriting:** If you've found a dish that speaks to you, you have the option of favoriting it.
 * **Un-Favoriting:** If a dish you thought would be good wasn't, you have the option of removing it as a favorite.
+* **Random Cuisine Button:** If you're unsure of the cuisine you'd like to try, give the `Randomize Cuisine` button a press.
 * **Account System:** Quite rudimentary but allows for signup, login, and logout. This account is also linked to your favorites.
 * **Error Handling for User Input:** For the field where you can input information it is safely guarded against incorrect inputs, empty fields, and sql injection.
 
