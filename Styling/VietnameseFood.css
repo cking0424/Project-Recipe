@@ -225,7 +225,7 @@ span.stretch2 {
     inset-block-start: -42.5%;
 
     max-height: 70%;
-    overflow: scroll;
+    overflow: hidden;
 
     margin-left: 1%;
 }
@@ -301,7 +301,7 @@ span.stretch2 {
     inset-block-start: -90px;
     max-height: 69px;
 
-    overflow: scroll;
+    overflow: hidden;
 
     margin-left: 1%;
 }
