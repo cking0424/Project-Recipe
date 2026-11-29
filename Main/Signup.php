@@ -12,30 +12,38 @@
     <title>Signup Page</title>
 
     <link href="../Styling/LogInPage.css" rel="stylesheet">
+
+    <!--FONTS-->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cherry+Bomb+One&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Chewy&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Huninn&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Sofia">
 </head>
 <body>
     <header>
 
         <div class="TopNav">
             <div><img src="wow"></div>
-            <div><h1>SnapGredients</h1></div>
+            <div><h1 class="sofia">SnapGredients</h1></div>
             <div href="N/A">
-                <a id="NavHome" href="Website Recipe Transcriber.php">Home</a>
+                <a class="huninn" id="NavHome" href="Website Recipe Transcriber.php"><span class="stretch">Home</span></a>
             </div>
             <div>
-                <a id="Ben" href="Recommended.html">Chinese</a>
+                <a class="huninn" id="Ben" href="Recommended.html"><span class="stretch">Chinese</span></a>
             </div>
             <div>
-                <a id="Chand" href="myrecipe.html">Mediterranean</a>
+                <a class="huninn" id="Chand" href="myrecipe.html"><span class="stretch2">Mediterranean</span></a>
             </div>
             <div>
-                <a id="Max" href="vietnameseFood.php">Vietnamese</a>
+                <a class="huninn" id="Max" href="vietnameseFood.php"><span class="stretch">Vietnamese</span></a>
             </div>
             <div>
-                <a id="Sydney" href="Contact_Page.html">American</a>
+                <a class="huninn" id="Sydney" href="Contact_Page.html"><span class="stretch">American</span></a>
             </div>
             <div>
-                <a id="Sign" href="Signup.php">Signup/Login</a>
+                <a class="huninn" id="Sign" href="Signup.php"><span class="stretch2">Signup/Login</span></a>
             </div>
         </div>
                 
@@ -53,22 +61,22 @@
         <div class="innerform">
             <div>
                 <div>
-                    <h3>Login</h3>
+                    <h3 class="sofia">Login</h3>
                 </div>
 
                 <div>
                     <form action="../includes/login/login-inc.php" method="post">
 
                         <div>
-                            <input type="text" name="username" placeholder="Username" >
+                            <input class="huninn" type="text" name="username" placeholder="Username" >
                         </div>
 
                         <div>
-                            <input type="password" name="pwd" placeholder="Password" >
+                            <input class="huninn" type="password" name="pwd" placeholder="Password" >
                         </div>
 
                         <div>
-                            <button>Login</button>
+                            <button class="huninn">Login</button>
                         </div>
 
                     </form>
@@ -84,7 +92,7 @@
     
         <div class="innerform">
             <div>
-                <h3>Signup</h3>
+                <h3 class="sofia">Signup</h3>
             </div>
             
             <div>
@@ -95,12 +103,12 @@
                     </div>
     
                     <div>
-                        <button>Signup</button>
+                        <button class="huninn">Signup</button>
                     </div>
 
                 </form>
             </div>
-            <div>
+        <div>
                 <?php 
                 check_signup_errors();
                 ?>
@@ -109,10 +117,10 @@
 
         <div class="innerform">
             <div>
-                <h3>Logout</h3>
+                <h3 class="sofia">Logout</h3>
 
                 <form action="../includes/login/logout-inc.php" method="post">
-                    <button>Logout</button>
+                    <button class="huninn">Logout</button>
                 </form>
             </div>
         </div>
