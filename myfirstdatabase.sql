@@ -264,3 +264,151 @@ COMMIT;
 /*!40101 SET CHARACTER_SET_CLIENT=@OLD_CHARACTER_SET_CLIENT */;
 /*!40101 SET CHARACTER_SET_RESULTS=@OLD_CHARACTER_SET_RESULTS */;
 /*!40101 SET COLLATION_CONNECTION=@OLD_COLLATION_CONNECTION */;
+
+
+- Mediterranean tables for `myfirstdatabase`, same layout as max_main / max_side / max_drink.
+-- Import into the EXISTING myfirstdatabase (do not create a new database).
+-- Naming scheme: (first_name)_(course_type). "chand" assumed from the #Chand nav id.
+
+SET SQL_MODE = "NO_AUTO_VALUE_ON_ZERO";
+START TRANSACTION;
+SET time_zone = "+00:00";
+
+-- --------------------------------------------------------
+
+--
+-- Table structure for table `chand_drink`
+--
+
+CREATE TABLE `chand_drink` (
+  `id` int(11) NOT NULL,
+  `food_name` varchar(30) NOT NULL,
+  `description` text NOT NULL,
+  `image` text NOT NULL,
+  `link` varchar(255) NOT NULL,
+  `date_added` datetime NOT NULL DEFAULT curtime()
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_general_ci;
+
+--
+-- Dumping data for table `chand_drink`
+--
+
+INSERT INTO `chand_drink` (`id`, `food_name`, `description`, `image`, `link`, `date_added`) VALUES
+(1, 'Strawberry Lemonade', 'Sweet and tart lemonade blended with fresh strawberries', '../Images/strawberrylemonade.png', 'https://www.themediterraneandish.com/strawberry-lemonade/', '2026-11-29 12:00:00'),
+(2, 'Arabic Mint Tea', 'Warm black tea steeped with fresh mint', '../Images/arabicminttea.png', 'https://www.themediterraneandish.com/arabic-tea-with-fresh-mint/', '2026-11-29 12:00:00'),
+(3, 'Peach Iced Tea', 'Iced tea with peaches, fresh mint and honey', '../Images/peachicedtea.png', 'https://www.themediterraneandish.com/peach-iced-tea/', '2026-11-29 12:00:00'),
+(4, 'Watermelon Lemonade', 'Refreshing watermelon lemonade garnished with basil', '../Images/watermelonlemonade.png', 'https://www.themediterraneandish.com/watermelon-lemonade/', '2026-11-29 12:00:00'),
+(5, 'Tahini Date Shake', 'Creamy shake made with dates, banana and tahini', '../Images/tahinidateshake.png', 'https://www.themediterraneandish.com/tahini-date-banana-shake/', '2026-11-29 12:00:00'),
+(6, 'Greek Mountain Tea', 'Cozy herbal tea from the mountains of Greece', '../Images/greekmountaintea.png', 'https://www.themediterraneandish.com/greek-mountain-tea-guide/', '2026-11-29 12:00:00'),
+(7, 'Peach Lemonade', 'Juicy peach lemonade for a hot day', '../Images/peachlemonade.png', 'https://www.themediterraneandish.com/peach-lemonade/', '2026-11-29 12:00:00'),
+(8, 'Freddo Espresso', 'Greek iced coffee shaken until frothy', '../Images/freddoespresso.png', 'https://www.themediterraneandish.com/freddo-espress/', '2026-11-29 12:00:00'),
+(9, 'Hibiscus Thyme Sangria', 'Non-alcoholic sangria with hibiscus and thyme', '../Images/hibiscussangria.png', 'https://www.themediterraneandish.com/non-alcoholic-sangria/', '2026-11-29 12:00:00'),
+(10, 'Pomegranate Fizz Mocktail', 'Spiced pomegranate fizz with orange', '../Images/pomegranatefizz.png', 'https://www.themediterraneandish.com/pomegranate-fizz-mocktail/', '2026-11-29 12:00:00');
+
+-- --------------------------------------------------------
+
+--
+-- Table structure for table `chand_main`
+--
+
+CREATE TABLE `chand_main` (
+  `id` int(11) NOT NULL,
+  `food_name` varchar(30) NOT NULL,
+  `description` text NOT NULL,
+  `image` text NOT NULL,
+  `link` varchar(255) NOT NULL,
+  `date_added` datetime NOT NULL DEFAULT curtime()
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_general_ci;
+
+--
+-- Dumping data for table `chand_main`
+--
+
+INSERT INTO `chand_main` (`id`, `food_name`, `description`, `image`, `link`, `date_added`) VALUES
+(1, 'Shakshuka', 'A simple, savory, one pan shakshuka', '../Images/shakshuka.png', 'https://www.themediterraneandish.com/shakshuka-recipe/', '2026-11-29 12:00:00'),
+(2, 'Crispy Salmon Bowl', 'Pan seared salmon with crunchy golden rice', '../Images/salmonbowl.png', 'https://www.themediterraneandish.com/salmon-rice-bowl/', '2026-11-29 12:00:00'),
+(3, 'Kofta Kebab', 'Ground beef and lamb kebabs with garlic, parsley and warm spices', '../Images/koftakebab.png', 'https://www.themediterraneandish.com/kofta-kebab-recipe/', '2026-11-29 12:00:00'),
+(4, 'Persian BBQ Chicken Thighs', 'Tender Persian-style chicken thighs with a quick marinade', '../Images/persianchicken.png', 'https://www.themediterraneandish.com/easy-persian-style-barbecue-chicken-thighs/', '2026-11-29 12:00:00'),
+(5, 'Chicken Fatteh Bowls', 'Lebanese chicken with toasted pita, rice and salad in one bowl', '../Images/chickenfatteh.png', 'https://www.themediterraneandish.com/lebanese-chicken-fatteh-dinner-bowls/', '2026-11-29 12:00:00'),
+(6, 'Sicilian Fish Stew', 'Fish in a white wine and tomato broth with garlic and capers', '../Images/sicilianfishstew.png', 'https://www.themediterraneandish.com/sicilian-fish-stew/', '2026-11-29 12:00:00'),
+(7, 'Grilled Lamb with Mint Pesto', 'Garlic and herb marinated leg of lamb grilled to perfection', '../Images/grilledlamb.png', 'https://www.themediterraneandish.com/mediterranean-grilled-lamb-leg-mint-pesto/', '2026-11-29 12:00:00'),
+(8, 'Za''atar Salmon', 'Sheet pan salmon with a crusty za''atar topping and veggies', '../Images/zaatarsalmon.png', 'https://www.themediterraneandish.com/zaatar-garlic-salmon-recipe/', '2026-11-29 12:00:00'),
+(9, 'Easy Baked Ziti', 'Baked ziti with Italian sausage and fresh mozzarella', '../Images/bakedziti.png', 'https://www.themediterraneandish.com/easy-baked-ziti-recipe-italian-sausage-fresh-mozzarella/', '2026-11-29 12:00:00'),
+(10, 'Baked Cod with Pesto', 'Baked cod with a bold pistachio cilantro pesto', '../Images/bakedcod.png', 'https://www.themediterraneandish.com/easy-baked-cod-recipe-with-pistachio-cilantro-pesto/', '2026-11-29 12:00:00');
+
+-- --------------------------------------------------------
+
+--
+-- Table structure for table `chand_side`
+--
+
+CREATE TABLE `chand_side` (
+  `id` int(11) NOT NULL,
+  `food_name` varchar(30) NOT NULL,
+  `description` text NOT NULL,
+  `image` text NOT NULL,
+  `link` varchar(255) NOT NULL,
+  `date_added` datetime NOT NULL DEFAULT curtime()
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_general_ci;
+
+--
+-- Dumping data for table `chand_side`
+--
+
+INSERT INTO `chand_side` (`id`, `food_name`, `description`, `image`, `link`, `date_added`) VALUES
+(1, 'Torrijas', 'Sweet and crispy fried bread with an orange marmalade topping', '../Images/torrijas.png', 'https://www.foodandwine.com/torrijas-7967336', '2026-11-29 12:00:00'),
+(2, 'Spanakopita', 'Greek spinach and feta pie with a crispy phyllo crust', '../Images/spanakopita.png', 'https://www.themediterraneandish.com/spanakopita-recipe-greek-spinach-pie/', '2026-11-29 12:00:00'),
+(3, 'Greek Green Beans', 'Green beans simmered in olive oil and tomato (fasolakia)', '../Images/fasolakia.png', 'https://www.themediterraneandish.com/greek-green-beans-fasolakia/', '2026-11-29 12:00:00'),
+(4, 'Fasolada', 'Greek white bean soup with celery and Mediterranean spices', '../Images/fasolada.png', 'https://www.themediterraneandish.com/greek-bean-soup-fasolada/', '2026-11-29 12:00:00'),
+(5, 'Stuffed Zucchini', 'Zucchini stuffed with spiced rice, beef, tomatoes and herbs', '../Images/stuffedzucchini.png', 'https://www.themediterraneandish.com/stuffed-zucchini-recipe/', '2026-11-29 12:00:00'),
+(6, 'Zucchini Eggah', 'Middle Eastern baked omelet with zucchini, onion and mint', '../Images/zucchinieggah.png', 'https://www.themediterraneandish.com/middle-eastern-zucchini-baked-omelet-eggah/', '2026-11-29 12:00:00'),
+(7, 'Greek Omelet', 'Open-faced omelet with tomatoes, feta and fresh mint', '../Images/greekomelet.png', 'https://www.themediterraneandish.com/greek-omelet-recipe-tomatoes/', '2026-11-29 12:00:00'),
+(8, 'Egyptian Koshari', 'Spiced lentils, rice, chickpeas and pasta with tomato sauce', '../Images/koshari.png', 'https://www.themediterraneandish.com/egyptian-koshari-recipe/', '2026-11-29 12:00:00'),
+(9, 'Baked Kofta Pita Sandwich', 'Baked lamb kofta patties in pita with veggies and hummus', '../Images/koftapita.png', 'https://www.themediterraneandish.com/baked-kofta-pita-sandwich-tutorial/', '2026-11-29 12:00:00'),
+(10, 'Beef Stew with Green Beans', 'Middle Eastern beef stew with green beans and warm spices', '../Images/beefstew.png', 'https://www.themediterraneandish.com/middle-eastern-beef-stew-recipe-with-green-beans/', '2026-11-29 12:00:00');
+
+--
+-- Indexes for dumped tables
+--
+
+--
+-- Indexes for table `chand_drink`
+--
+ALTER TABLE `chand_drink`
+  ADD PRIMARY KEY (`id`);
+
+--
+-- Indexes for table `chand_main`
+--
+ALTER TABLE `chand_main`
+  ADD PRIMARY KEY (`id`);
+
+--
+-- Indexes for table `chand_side`
+--
+ALTER TABLE `chand_side`
+  ADD PRIMARY KEY (`id`);
+
+--
+-- AUTO_INCREMENT for dumped tables
+--
+
+--
+-- AUTO_INCREMENT for table `chand_drink`
+--
+ALTER TABLE `chand_drink`
+  MODIFY `id` int(11) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=11;
+
+--
+-- AUTO_INCREMENT for table `chand_main`
+--
+ALTER TABLE `chand_main`
+  MODIFY `id` int(11) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=11;
+
+--
+-- AUTO_INCREMENT for table `chand_side`
+--
+ALTER TABLE `chand_side`
+  MODIFY `id` int(11) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=11;
+COMMIT;
+
