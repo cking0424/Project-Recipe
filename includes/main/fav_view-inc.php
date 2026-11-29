@@ -37,6 +37,7 @@ if (isset($_SESSION['user_id'])) {
 
 }
 
+#DO NOT USE OBSOLETE FUNCTION
 function render_fav_table(object $pdo) {
 
     $length = count($_SESSION['user_favorites']);
@@ -77,4 +78,11 @@ function check_favorite_errors() {
     } else if (isset($_GET["favorite"]) && $_GET["favorite"] === "success") {
         echo '<p class="favorite-success huninn">Favorited!</p>';
     }
+}
+
+function render_fav_already() {
+    if (isset($_SESSION['already_favorited'])) {
+        echo $_SESSION['already_favorited'];
+    }
+
 }
