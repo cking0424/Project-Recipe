@@ -365,6 +365,9 @@ span.stretch2 {
 
     cursor: pointer;
 }
+.container #Remove:hover {
+    background-color: darkred;
+}
 
 /*Styling for login status*/
 .login_status {
