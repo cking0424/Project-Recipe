@@ -162,7 +162,7 @@
         </div>
     </div>
 
-    <h1 class="sofia" id="HeaderSelect">Favorites</h1>
+    <h1 id="FavoriteHeader" class="sofia" id="HeaderSelect">Favorites</h1>
 
     <div class="results">
         <?php render_favorites($pdo) ?>
