@@ -156,8 +156,8 @@ span.stretch2 {
     inset-inline-start: 24%;
 
     display: flex;
-    flex-flow: column nowrap;
-    align-items: center;
+    flex-flow: row nowrap;
+    align-items: top;
     justify-content: center;
     
     width: 50%;
@@ -178,18 +178,40 @@ span.stretch2 {
 
 .forms .innerform {
     position: relative;
-
+    
     display: flex;
     flex-flow: column nowrap;
-    justify-content: center;
+
+    justify-content: top;
 
     width: 50%;
+    padding: 15px;
+    margin: 15px;
+
+    border: 4px solid white;
+    border-radius: 20px;
+    background-color: darkgray;
 
 
 }
+#LogInForm {
+    padding-top: 8px;
+}
+#LogInButton {
+    padding-top: 58px;
+}
+#LogOutButton {
+    padding-top: 161px;
+}
+
 .forms .innerform h3 {
     text-align: center;
 
+    border: 4px solid green;
+    border-radius: 20px;
+    background-color: seagreen;
+    margin-left: 20%;
+    margin-right: 20%;
 
     font-size: 30px;
 }
@@ -204,6 +226,7 @@ span.stretch2 {
 }
 .innerform form div {
     padding: 3%;
+    margin-right: 2%;
 }
 .innerform form input {
     border: 4px solid white;
@@ -242,8 +265,8 @@ form button:hover {
 /*Styling for login status*/
 .login_status {
     position: absolute;
-    inset-inline-start: 1%;
-    inset-block-start: 92.5%;
+    inset-inline-start: 90%;
+    inset-block-start: 10%;
 
     padding: 4px;
     border: 3px solid darkgreen;
