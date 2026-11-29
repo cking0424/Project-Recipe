@@ -77,8 +77,11 @@ function check_favorite_errors() {
         unset($_SESSION['errors_favorite']);
     } else if (isset($_GET["favorite"]) && $_GET["favorite"] === "success") {
         echo '<p class="favorite-success huninn">Favorited!</p>';
+    } else {
+        echo '<p>&#8203</p>';
     }
 }
+
 
 function render_fav_already() {
     if (isset($_SESSION['already_favorited'])) {
