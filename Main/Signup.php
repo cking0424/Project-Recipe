@@ -27,7 +27,7 @@
 
         <div class="TopNav">
             <div><img src="wow"></div>
-            <div><h1 class="sofia">SnapGredients</h1></div>
+            <div><h1 class="sofia">DinnerSlots</h1></div>
             <div href="N/A">
                 <a class="huninn" id="NavHome" href="Home.php"><span class="stretch">Home</span></a>
             </div>
@@ -66,7 +66,7 @@
                 </div>
 
                 <div>
-                    <form action="../includes/login/login-inc.php" method="post">
+                    <form id="LogInForm" action="../includes/login/login-inc.php" method="post">
 
                         <div>
                             <input class="huninn" type="text" name="username" placeholder="Username" >
@@ -76,7 +76,7 @@
                             <input class="huninn" type="password" name="pwd" placeholder="Password" >
                         </div>
 
-                        <div>
+                        <div id="LogInButton">
                             <button class="huninn">Login</button>
                         </div>
 
@@ -121,7 +121,10 @@
                 <h3 class="sofia">Logout</h3>
 
                 <form action="../includes/login/logout-inc.php" method="post">
-                    <button class="huninn">Logout</button>
+                    <div id="LogOutButton">
+                        <button class="huninn" id="logout">Logout</button>
+                    </div>
+                    
                 </form>
             </div>
         </div>
