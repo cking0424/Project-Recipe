@@ -6,6 +6,7 @@ require_once '../includes/login/login_view-inc.php';
 <!DOCTYPE html>
 <html lang="en">
 <link href="../Styling/website.css" rel="Stylesheet">
+<link href="../Styling/Fonts.css" rel="Stylesheet">
 
 <!--FONTS-->
 <link rel="preconnect" href="https://fonts.googleapis.com">
