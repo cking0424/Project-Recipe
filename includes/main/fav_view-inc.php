@@ -17,34 +17,64 @@ if (isset($_SESSION['user_id'])) {
 
         echo '<div>
             <div class="container">
-                <h4><b>' . $result['food_name'] . '</b></h4>
-                <a href="' . $result['link'] . '">Link</a>
+                <h4 class="chewy"><b>' . $result['food_name'] . '</b></h4>
+                <a class="huninn" href="' . $result['link'] . '">Link</a>
 
-                <form class="Remove" action="../includes/main/rem-inc.php" method="post">
+                <form class="huninn" class="Remove" action="../includes/main/rem-inc.php" method="post">
                     <input type="hidden" name="rem" value="' . $result['id'] . '">
-                    <button id="Remove" name="Remove_Item" value="' . $tableName . '">Remove</button><br>
+                    <button class="huninn" id="Remove" name="Remove_Item" value="' . $tableName . '">Remove</button><br>
                 </form>
-                <p>' . $result['description'] . '</p>
+                <p class="huninn">' . $result['description'] . '</p>
             </div>
         </div>';
 
 
     }
 }
+    
+
+    
+
+}
+
+function render_fav_table(object $pdo) {
+
+    $length = count($_SESSION['user_favorites']);
+    
+
+    for ($i = 0; $i < $length; $i++) {
+        echo '<br>';
+        echo 'loop: ' . $i;
+        echo '<br>';
+
+        echo $dish_id = $_SESSION['user_favorites'][$i]['dish_id'];
+        echo $tableName = $_SESSION['user_favorites'][$i]['courseType'];
+
+        echo gettype($dish_id);
+        echo gettype($tableName);
+
+        $result = get_favorite_dish($pdo, $dish_id, $tableName);
+        
+        echo $result['food_name'];
+        echo '<br>';
+        echo "Success";
+
+
+    }
+
+    
 }
 
 function check_favorite_errors() {
     if (isset($_SESSION["errors_favorite"])) {
         $errors = $_SESSION["errors_favorite"];
 
-        echo "<br>";
-
         foreach ($errors as $error) {
-            echo '<p class="favorite-error">' . $error . '</p>';
+            echo '<p class="favorite-error huninn">' . $error . '</p>';
         }
 
         unset($_SESSION['errors_favorite']);
     } else if (isset($_GET["favorite"]) && $_GET["favorite"] === "success") {
-        echo '<p class="favorite-success">Favorited!</p>';
+        echo '<p class="favorite-success huninn">Favorited!</p>';
     }
 }
