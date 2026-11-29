@@ -11,9 +11,11 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Signup Page</title>
 
+    <!--STYLESHEETS-->
     <link href="../Styling/LogInPage.css" rel="stylesheet">
     <link href="../Styling/topnav.css" rel="Stylesheet">
     <link href="../Styling/Fonts.css" rel="Stylesheet">
+    <!--END STYLESHEETS-->
 
     <!--FONTS-->
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -22,6 +24,7 @@
     <link href="https://fonts.googleapis.com/css2?family=Chewy&display=swap" rel="stylesheet">
     <link href="https://fonts.googleapis.com/css2?family=Huninn&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Sofia">
+    <!--END FONTS-->
 </head>
 <body>
     <header>
