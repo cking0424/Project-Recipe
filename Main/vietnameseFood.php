@@ -152,7 +152,7 @@
 
         <div class="Control_Buttons">
             <form class="randomizer" action="vietnameseFood.php" method="post">
-                <button class="chewy" id="Randomizer">Randomize All</button><br>
+                <button class="huninn" id="Randomizer">Randomize All</button><br>
             </form>
             <br>
             <?php check_favorite_errors(); ?>
