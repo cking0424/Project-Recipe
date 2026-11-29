@@ -6,7 +6,7 @@ function output_username() {
     if (isset($_SESSION["user_id"])) {
         echo '<p class="login_status">You are logged in as ' . $_SESSION["user_username"] . '</p>';
     } else {
-        echo '<p class="login_status">You are not logged in</p>';
+        echo '<p class="login_status huninn">You are not logged in</p>';
     }
 }
 
@@ -17,12 +17,12 @@ function check_login_errors() {
         echo "<br>";
 
         foreach ($errors as $error) {
-            echo '<p class="form-error">' . $error . '</p>';
+            echo '<p class="form-error huninn">' . $error . '</p>';
         }
 
         unset($_SESSION['errors_login']);
     } else if (isset($_GET["login"]) && $_GET["login"] === "success") {
         echo "<br>";
-        echo '<p class="form-success">Login success!</p>';
+        echo '<p class="form-success huninn">Login success!</p>';
     }
 }
