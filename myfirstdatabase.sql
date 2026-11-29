@@ -158,125 +158,6 @@ INSERT INTO `max_side` (`id`, `food_name`, `description`, `image`, `link`, `date
 -- --------------------------------------------------------
 
 --
--- Table structure for table `users`
---
-
-CREATE TABLE `users` (
-  `id` int(11) NOT NULL,
-  `username` varchar(30) NOT NULL,
-  `pwd` varchar(255) NOT NULL,
-  `email` varchar(100) NOT NULL,
-  `created_at` datetime NOT NULL DEFAULT curtime()
-) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_general_ci;
-
---
--- Dumping data for table `users`
---
-
-INSERT INTO `users` (`id`, `username`, `pwd`, `email`, `created_at`) VALUES
-(13, 'tpos', '$2y$12$UGf.lqkUNUc38Bd5Oq3rru3N.K8L0GMLUB0yE9pN3.d66Jc.mdToi', 'test@gmail.com', '2026-11-24 04:53:36'),
-(14, 'test2', '$2y$12$wWSoS48tPr/u4kjr6YbfvOUClVqyRiuzap/UQ51UlSAK8/FgTEHi.', 'test2@gmail.com', '2026-11-24 15:02:31'),
-(15, 'tposu', '$2y$12$Ga84hI41N97aRrRk3zndy.g0nOTsKHSTWsxoo1ZGcm06LL9p7GzuW', 'testing@gmail.com', '2026-11-24 22:28:26'),
-(17, 'meowmeow', '$2y$12$orOa42qNgKU88uZ6wQdDD.1h0qEg0eHQyZQuI61UGPFBQq0qI8jXi', 'test4@gmail.com', '2026-11-24 22:39:55'),
-(18, 'godleh', '$2y$12$Rv1knGTweB0YVXCUGGUjg.L.VnsLxifpXAFS8PMSptkNU.wJWhGZu', 'godleh@godleh.com', '2026-11-25 01:33:46'),
-(19, 'ileftclick', '$2y$12$9u7NStr.cTs0GoR2oTSAluLDFd79GXfqpo.oP4Llq.XkmvfoyTOUK', 'ileftclick@gmail.com', '2026-11-25 01:37:13');
-
---
--- Indexes for dumped tables
---
-
---
--- Indexes for table `favorites`
---
-ALTER TABLE `favorites`
-  ADD PRIMARY KEY (`id`),
-  ADD KEY `user_id` (`user_id`);
-
---
--- Indexes for table `max_drink`
---
-ALTER TABLE `max_drink`
-  ADD PRIMARY KEY (`id`);
-
---
--- Indexes for table `max_main`
---
-ALTER TABLE `max_main`
-  ADD PRIMARY KEY (`id`);
-
---
--- Indexes for table `max_side`
---
-ALTER TABLE `max_side`
-  ADD PRIMARY KEY (`id`);
-
---
--- Indexes for table `users`
---
-ALTER TABLE `users`
-  ADD PRIMARY KEY (`id`);
-
---
--- AUTO_INCREMENT for dumped tables
---
-
---
--- AUTO_INCREMENT for table `favorites`
---
-ALTER TABLE `favorites`
-  MODIFY `id` int(11) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=28;
-
---
--- AUTO_INCREMENT for table `max_drink`
---
-ALTER TABLE `max_drink`
-  MODIFY `id` int(11) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=11;
-
---
--- AUTO_INCREMENT for table `max_main`
---
-ALTER TABLE `max_main`
-  MODIFY `id` int(11) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=11;
-
---
--- AUTO_INCREMENT for table `max_side`
---
-ALTER TABLE `max_side`
-  MODIFY `id` int(11) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=11;
-
---
--- AUTO_INCREMENT for table `users`
---
-ALTER TABLE `users`
-  MODIFY `id` int(11) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=21;
-
---
--- Constraints for dumped tables
---
-
---
--- Constraints for table `favorites`
---
-ALTER TABLE `favorites`
-  ADD CONSTRAINT `favorites_ibfk_1` FOREIGN KEY (`user_id`) REFERENCES `users` (`id`) ON DELETE SET NULL;
-COMMIT;
-
-/*!40101 SET CHARACTER_SET_CLIENT=@OLD_CHARACTER_SET_CLIENT */;
-/*!40101 SET CHARACTER_SET_RESULTS=@OLD_CHARACTER_SET_RESULTS */;
-/*!40101 SET COLLATION_CONNECTION=@OLD_COLLATION_CONNECTION */;
-
-
-- Mediterranean tables for `myfirstdatabase`, same layout as max_main / max_side / max_drink.
--- Import into the EXISTING myfirstdatabase (do not create a new database).
--- Naming scheme: (first_name)_(course_type). "chand" assumed from the #Chand nav id.
-
-SET SQL_MODE = "NO_AUTO_VALUE_ON_ZERO";
-START TRANSACTION;
-SET time_zone = "+00:00";
-
--- --------------------------------------------------------
-
---
 -- Table structure for table `chand_drink`
 --
 
@@ -367,9 +248,60 @@ INSERT INTO `chand_side` (`id`, `food_name`, `description`, `image`, `link`, `da
 (9, 'Baked Kofta Pita Sandwich', 'Baked lamb kofta patties in pita with veggies and hummus', '../Images/koftapita.png', 'https://www.themediterraneandish.com/baked-kofta-pita-sandwich-tutorial/', '2026-11-29 12:00:00'),
 (10, 'Beef Stew with Green Beans', 'Middle Eastern beef stew with green beans and warm spices', '../Images/beefstew.png', 'https://www.themediterraneandish.com/middle-eastern-beef-stew-recipe-with-green-beans/', '2026-11-29 12:00:00');
 
+-- --------------------------------------------------------
+
+--
+-- Table structure for table `users`
+--
+
+CREATE TABLE `users` (
+  `id` int(11) NOT NULL,
+  `username` varchar(30) NOT NULL,
+  `pwd` varchar(255) NOT NULL,
+  `email` varchar(100) NOT NULL,
+  `created_at` datetime NOT NULL DEFAULT curtime()
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_general_ci;
+
+--
+-- Dumping data for table `users`
+--
+
+INSERT INTO `users` (`id`, `username`, `pwd`, `email`, `created_at`) VALUES
+(13, 'tpos', '$2y$12$UGf.lqkUNUc38Bd5Oq3rru3N.K8L0GMLUB0yE9pN3.d66Jc.mdToi', 'test@gmail.com', '2026-11-24 04:53:36'),
+(14, 'test2', '$2y$12$wWSoS48tPr/u4kjr6YbfvOUClVqyRiuzap/UQ51UlSAK8/FgTEHi.', 'test2@gmail.com', '2026-11-24 15:02:31'),
+(15, 'tposu', '$2y$12$Ga84hI41N97aRrRk3zndy.g0nOTsKHSTWsxoo1ZGcm06LL9p7GzuW', 'testing@gmail.com', '2026-11-24 22:28:26'),
+(17, 'meowmeow', '$2y$12$orOa42qNgKU88uZ6wQdDD.1h0qEg0eHQyZQuI61UGPFBQq0qI8jXi', 'test4@gmail.com', '2026-11-24 22:39:55'),
+(18, 'godleh', '$2y$12$Rv1knGTweB0YVXCUGGUjg.L.VnsLxifpXAFS8PMSptkNU.wJWhGZu', 'godleh@godleh.com', '2026-11-25 01:33:46'),
+(19, 'ileftclick', '$2y$12$9u7NStr.cTs0GoR2oTSAluLDFd79GXfqpo.oP4Llq.XkmvfoyTOUK', 'ileftclick@gmail.com', '2026-11-25 01:37:13');
+
 --
 -- Indexes for dumped tables
 --
+
+--
+-- Indexes for table `favorites`
+--
+ALTER TABLE `favorites`
+  ADD PRIMARY KEY (`id`),
+  ADD KEY `user_id` (`user_id`);
+
+--
+-- Indexes for table `max_drink`
+--
+ALTER TABLE `max_drink`
+  ADD PRIMARY KEY (`id`);
+
+--
+-- Indexes for table `max_main`
+--
+ALTER TABLE `max_main`
+  ADD PRIMARY KEY (`id`);
+
+--
+-- Indexes for table `max_side`
+--
+ALTER TABLE `max_side`
+  ADD PRIMARY KEY (`id`);
 
 --
 -- Indexes for table `chand_drink`
@@ -390,8 +322,38 @@ ALTER TABLE `chand_side`
   ADD PRIMARY KEY (`id`);
 
 --
+-- Indexes for table `users`
+--
+ALTER TABLE `users`
+  ADD PRIMARY KEY (`id`);
+
+--
 -- AUTO_INCREMENT for dumped tables
 --
+
+--
+-- AUTO_INCREMENT for table `favorites`
+--
+ALTER TABLE `favorites`
+  MODIFY `id` int(11) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=28;
+
+--
+-- AUTO_INCREMENT for table `max_drink`
+--
+ALTER TABLE `max_drink`
+  MODIFY `id` int(11) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=11;
+
+--
+-- AUTO_INCREMENT for table `max_main`
+--
+ALTER TABLE `max_main`
+  MODIFY `id` int(11) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=11;
+
+--
+-- AUTO_INCREMENT for table `max_side`
+--
+ALTER TABLE `max_side`
+  MODIFY `id` int(11) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=11;
 
 --
 -- AUTO_INCREMENT for table `chand_drink`
@@ -410,5 +372,24 @@ ALTER TABLE `chand_main`
 --
 ALTER TABLE `chand_side`
   MODIFY `id` int(11) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=11;
+
+--
+-- AUTO_INCREMENT for table `users`
+--
+ALTER TABLE `users`
+  MODIFY `id` int(11) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=21;
+
+--
+-- Constraints for dumped tables
+--
+
+--
+-- Constraints for table `favorites`
+--
+ALTER TABLE `favorites`
+  ADD CONSTRAINT `favorites_ibfk_1` FOREIGN KEY (`user_id`) REFERENCES `users` (`id`) ON DELETE SET NULL;
 COMMIT;
 
+/*!40101 SET CHARACTER_SET_CLIENT=@OLD_CHARACTER_SET_CLIENT */;
+/*!40101 SET CHARACTER_SET_RESULTS=@OLD_CHARACTER_SET_RESULTS */;
+/*!40101 SET COLLATION_CONNECTION=@OLD_COLLATION_CONNECTION */;
