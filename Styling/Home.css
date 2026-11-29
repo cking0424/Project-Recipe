@@ -1,7 +1,8 @@
 
 /*Website General Formatting*/
 body{
-    background-color: #ffe4c4;
+    background: url(../Images/polkadot.png);
+    background-size: 1920px;
 }
 h1{
     text-align: center;
