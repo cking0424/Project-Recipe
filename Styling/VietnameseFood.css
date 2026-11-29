@@ -103,6 +103,8 @@ span.stretch2 {
 /*Styling Header*/
 .TopNav div h1 {
     font-size: 48px;
+    text-align: left;
+    
     min-width: 600px;
 }
 
