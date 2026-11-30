@@ -24,8 +24,6 @@
 
 .CardContainer > div {
     border: 4px solid seagreen;
-    margin-left: 10px;
-    margin-right: 10px;
 
     overflow: hidden;
     z-index: 100;
@@ -34,18 +32,21 @@
 }
 
 .CardContainer > div:nth-child(1) {
+    background-color: seagreen;
     grid-row-start: 1;
     grid-row-end: 4;
 
     grid-column-start: 2;
 }
 .CardContainer > div:nth-child(2) {
+    background-color: seagreen;
     grid-row-start: 1;
     grid-row-end: 4;
     
     grid-column-start: 3;
 }
 .CardContainer > div:nth-child(3) {
+    background-color: seagreen;
     grid-row-start: 1;
     grid-row-end: 4;
 
@@ -62,8 +63,15 @@
 }
 
 .Image {
+
     display: flex;
     justify-content: center;
+
+    overflow: hidden;
+}
+#Image {
+    border: 2px solid lightgreen;
+    border-radius: 10px;
 }
 
 .CardContainer .randomizer {
@@ -94,10 +102,10 @@
 }
 .container h4 {
 
-    background-color: seagreen;
+    background-color: lightgreen;
     padding: 6px;
     position: relative;
-    inset-block-start: -20%;
+    inset-block-start: -22%;
 }
 .container p {
     position: relative;
