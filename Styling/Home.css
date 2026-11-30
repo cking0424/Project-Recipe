@@ -27,15 +27,15 @@
 #FoodImg2 {
     inset-block-start: 35px;
 }
-#earth {
+#LargeLogo {
     border: 0px transparent;
 
     overflow: hidden;
 
-    max-width: 500px;
+    max-width: 400px;
 
-    inset-inline-start: 75px;
-    inset-block-start: -50px;
+    inset-inline-start: 190px;
+    inset-block-start: 0px;
 }
 
 .Information > div:nth-child(3) {
