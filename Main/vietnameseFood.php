@@ -8,6 +8,15 @@
     require_once '../includes/main/fav_contr-inc.php';
     require_once '../includes/main/fav_view-inc.php';
     
+    $stored = $_SESSION['stored_rand_data'] ?? null;
+    if ($stored && (
+        ($stored['mainTable'] ?? '')  !== 'max_main' ||
+        ($stored['sideTable'] ?? '')  !== 'max_side' ||
+        ($stored['drinkTable'] ?? '') !== 'max_drink'
+    )) {
+        unset($_SESSION['stored_rand_data']);
+}
+
     fullRandomizer($pdo, "max_main", "max_side", "max_drink", "vietnameseFood.php");
 
     $mainCourse = htmlspecialchars($_SESSION['stored_rand_data']['mainCourse']);
@@ -62,7 +71,7 @@
 
         <div class="TopNav">
             <div><img src="../Images/logo.png" width="50%"></div>
-            <div><h1 class="sofia">SnapGredients</h1></div>
+            <div><h1 class="sofia">DinnerSlots</h1></div>
             <div href="N/A">
                 <a class="huninn" id="NavHome" href="Home.php"><span class="stretch">Home</span></a>
             </div>
@@ -85,11 +94,13 @@
                 
     </header>
     <br>
-
+    <div>
+        <h1 class="sofia">Vietnam</h1>
+    </div>
     <div class="CardContainer">
         <div class="card">
             <div class="Image">
-                <img id="Image" src="<?= $mainPic?>" alt="Vietnamese Main" style="width: 100%;">
+                <img id="Image" src="<?= $mainPic?>" alt="<?= $mainCourse?>" style="width: 100%;">
             </div>
 
             <?php 
@@ -111,7 +122,7 @@
 
         <div class="card">
             <div class="Image">
-                <img id="Image" src="<?= $sidePic?>" alt="Vietnamese Side" style="width: 100%;">
+                <img id="Image" src="<?= $sidePic?>" alt="<?= $side?>" style="width: 100%;">
             </div>
 
             <?php 
@@ -133,7 +144,7 @@
         
         <div class="card">
             <div class="Image">
-                <img id="Image" src="<?= $drinkPic?>" alt="Vietnamese Drink" style="width: 100%">
+                <img id="Image" src="<?= $drinkPic?>" alt="<?= $drink?>" style="width: 100%">
             </div>
             
             <?php 
@@ -167,5 +178,9 @@
     <div class="results">
         <?php render_favorites($pdo) ?>
     </div>
+
+    <footer class="VietFooter">
+        <p class="huninn">SnapGredients &middot; Vietnamese recipes link to their original sources.</p>
+    </footer>
     
 </body>
