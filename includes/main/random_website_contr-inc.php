@@ -6,13 +6,13 @@ function redirect_random() {
 
         switch ($random_num) {
             case '1':
-                header("Location: ../../Main/chinese.html");
+                header("Location: ../../Main/chinese.php");
                 break;
             case '2':
-                header("Location: ../../Main/Mediterranean.html");
+                header("Location: ../../Main/Mediterranean.php");
                 break;
             case '3':
-                header("Location: ../../Main/myrecipe.html");
+                header("Location: ../../Main/American.php");
                 break;
             case '4':
                 header("Location: ../../Main/vietnameseFood.php");
