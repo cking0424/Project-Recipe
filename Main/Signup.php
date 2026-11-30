@@ -45,7 +45,7 @@
                 <a class="huninn" id="Max" href="vietnameseFood.php"><span class="stretch">Vietnamese</span></a>
             </div>
             <div>
-                <a class="huninn" id="Sydney" href="Contact_Page.html"><span class="stretch">American</span></a>
+                <a class="huninn" id="Sydney" href="American.php"><span class="stretch">American</span></a>
             </div>
             <div>
                 <a class="huninn" id="Sign" href="Signup.php"><span class="stretch2">Signup/Login</span></a>
