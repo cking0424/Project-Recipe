@@ -31,7 +31,7 @@ require_once '../includes/login/login_view-inc.php';
                 <a class="huninn" id="NavHome" href="Home.php"><span class="stretch">Home</span></a>
             </div>
             <div>
-                <a class="huninn" id="Ben" href="Recommended.html"><span class="stretch">Chinese</span></a>
+                <a class="huninn" id="Ben" href="chinese.php"><span class="stretch">Chinese</span></a>
             </div>
             <div>
                 <a class="huninn" id="Chand" href="Mediterranean.php"><span class="stretch2">Mediterranean</span></a>
