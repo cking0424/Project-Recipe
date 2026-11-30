@@ -45,7 +45,7 @@
     <html lang="en">
     <title>DinnerSlots | American</title>
 
-    <link href="../Styling/AmericanFood.css" rel="stylesheet">
+    <link href="../Styling/American.css" rel="stylesheet">
     <link href="../Styling/topnav.css" rel="Stylesheet">
     <link href="../Styling/Fonts.css" rel="Stylesheet">
  
