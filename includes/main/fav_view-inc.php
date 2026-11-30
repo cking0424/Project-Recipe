@@ -76,11 +76,14 @@ function check_favorite_errors() {
 
         unset($_SESSION['errors_favorite']);
     } else if (isset($_GET["favorite"]) && $_GET["favorite"] === "success") {
-        echo '<p class="favorite-success huninn">Favorited!</p>';
+        echo '<p class="favorite-success huninn">&#10084 Favorited!</p>';
+    } else if (isset($_GET["remove"]) && $_GET["remove"] === "success") {
+        echo '<p class="favorite-error huninn">Favorite Removed!</p>';
     } else {
         echo '<p>&#8203</p>';
     }
 }
+
 
 
 function render_fav_already() {
