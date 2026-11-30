@@ -3,6 +3,7 @@
     require_once '../includes/dbh-inc.php';
     require_once '../includes/main/randh_model-inc.php';
     require_once '../includes/main/randh_contr-inc.php';
+    require_once '../includes/login/login_view-inc.php';
 
     if (isset($_SESSION['stored_rand_data'])
         && $_SESSION['stored_rand_data']['mainTable'] !== 'ben_appetizer') {
@@ -48,6 +49,7 @@
     <link href="../Styling/chinese.css" rel="stylesheet">
 </head>
 <body>
+    <?php output_username() ?>
     <header>
         <nav class="TopNav" aria-label="Main navigation">
             <div><img src="../Images/logo.png" width="50%"></div>
