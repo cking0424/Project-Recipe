@@ -346,7 +346,7 @@
     <meta charset="UTF-8">
     <title>DinnerSlots | American Recipes</title>
 
-    <link href="../Styling/AmericanFood.css" rel="stylesheet">
+    <link href="../Styling/American.css" rel="stylesheet">
     <link href="../Styling/topnav.css" rel="Stylesheet">
     <link href="../Styling/Fonts.css" rel="Stylesheet">
 
@@ -382,7 +382,7 @@
                 <a class="huninn" id="Max" href="vietnameseFood.php"><span class="stretch">Vietnamese</span></a>
             </div>
             <div>
-                <a class="huninn" id="Sydney" href="americanFood.php"><span class="stretch">American</span></a>
+                <a class="huninn" id="Sydney" href="American.php"><span class="stretch">American</span></a>
             </div>
             <div>
                 <a class="huninn" id="Sign" href="Signup.php"><span class="stretch2">Signup/Login</span></a>
@@ -444,11 +444,11 @@
     <?php endforeach; ?>
 
     <div class="BackToDiner">
-        <a class="huninn" href="americanFood.php">Back to the American page</a>
+        <a class="huninn" href="American.php">Back to the American page</a>
     </div>
 
     <footer class="AmericanFooter">
-        <p class="huninn">DinnerSlots &middot; American recipes &middot; <a href="americanFood.php">Back to the American page</a></p>
+        <p class="huninn">DinnerSlots &middot; American recipes &middot; <a href="American.php">Back to the American page</a></p>
     </footer>
 
 </body>
