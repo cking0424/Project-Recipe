@@ -68,7 +68,7 @@ require_once '../includes/login/login_view-inc.php';
             </p></div>
         </div>
         <div>
-            <img id="earth" src="../Images/earth.png" alt="bigpicture" width=125%>
+            <img id="LargeLogo" src="../Images/logo.png" alt="bigpicture" width=100%>
         </div>
         <div>
             <img id="FoodImg2" src="../Images/bahnmi.png" alt="More delicious food" width=100%>
