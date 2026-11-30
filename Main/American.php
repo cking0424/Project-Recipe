@@ -166,7 +166,7 @@
         </div>
 
         <div class="Control_Buttons">
-            <form class="randomizer" action="americanFood.php" method="post">
+            <form class="randomizer" action="American.php" method="post">
                 <button class="huninn" id="Randomizer">Randomize All</button><br>
             </form>
             <br>
