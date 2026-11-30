@@ -70,7 +70,7 @@
                 <a class="huninn" id="Ben" href="Recommended.html"><span class="stretch">Chinese</span></a>
             </div>
             <div>
-                <a class="huninn" id="Chand" href="myrecipe.html"><span class="stretch2">Mediterranean</span></a>
+                <a class="huninn" id="Chand" href="Mediterranean.php"><span class="stretch2">Mediterranean</span></a>
             </div>
             <div>
                 <a class="huninn" id="Max" href="vietnameseFood.php"><span class="stretch">Vietnamese</span></a>
