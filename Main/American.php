@@ -13,7 +13,7 @@
         unset($_SESSION['stored_rand_data']);
     }
 
-    fullRandomizer($pdo, "sydney_main", "sydney_side", "sydney_drink", "americanFood.php");
+    fullRandomizer($pdo, "sydney_main", "sydney_side", "sydney_drink", "American.php");
 
     $mainCourse = htmlspecialchars($_SESSION['stored_rand_data']['mainCourse']);
     $mainDesc = htmlspecialchars($_SESSION['stored_rand_data']['mainDesc']);
