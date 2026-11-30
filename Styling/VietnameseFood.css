@@ -267,7 +267,7 @@
 .container #Remove {
     position: relative;
     
-    inset-block-start: -87px;
+    inset-block-start: -77px;
     inset-inline-start: 70%;
 
     z-index: 500;
