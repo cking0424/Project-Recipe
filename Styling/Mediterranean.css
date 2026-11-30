@@ -1,69 +1,80 @@
-body,
-body * {
+/* Mediterranean.css
+   Styles Mediterranean.php. Load after topnav.css and Fonts.css. */
+
+body {
     font-family: 'Lato', sans-serif;
 }
 
-
-.Information.RecipeGrid {
-    grid-template-columns: repeat(3, 1fr);
-    grid-template-rows: auto;
-    column-gap: 20px;
-    row-gap: 20px;
-    padding: 20px;
+.MedPage {
     margin: 0 2.5%;
-    border: 3px solid #ffe4c4;
-    border-radius: 10px;
 }
 
-.Information.RecipeGrid div {
-    border: none;
+/* ---------- Messages ---------- */
+.Notice {
+    max-width: 600px;
+    margin: 10px auto;
+    padding: 8px 12px;
+    border-radius: 6px;
+    text-align: center;
+}
+.Notice.success { color: #14532d; background-color: #d8f5e6; }
+.Notice.error   { color: #7f1d1d; background-color: #fde2e2; }
+
+/* ---------- Today's meal ---------- */
+.CardContainer {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 20px;
+    padding: 20px;
+
+    border: 10px solid #ffe4c4;
+    border-radius: 30px;
+    background-color: #fff3e0;
 }
 
-.RecipeCard {
+.Controls {
+    grid-column: 1 / -1;
+    text-align: center;
+}
+
+/* ---------- Dish card (used for the meal and for favorites) ---------- */
+.DishCard {
     display: flex;
     flex-direction: column;
+
     background-color: white;
     border: 3px solid white;
     border-radius: 10px;
     overflow: hidden;
 }
-
-.RecipeCard:hover {
+.DishCard:hover {
     border-color: seagreen;
 }
+
 .CardImage {
-    position: relative;
     background-color: #fff3e0;
     line-height: 0;
 }
 .CardImage img {
+    display: block;
     width: 100%;
     height: 240px;
     object-fit: cover;
-    display: block;
-}
-.CardImage .PhotoSource {
-    position: absolute;
-    right: 6px;
-    bottom: 6px;
-    padding: 2px 6px;
-    border-radius: 4px;
-    background-color: rgba(0, 0, 0, 0.55);
-    color: white;
-    font-size: 11px;
-    line-height: 1.3;
-    text-decoration: none;
-}
-.CardImage .PhotoSource:hover {
-    text-decoration: underline;
 }
 
-.RecipeCard .CardTitle {
-    background-color: seagreen;
+.CardTitle {
     padding: 6px 12px;
+    background-color: #1f6f43;
 }
-
-.RecipeCard .CardTitle h2 {
+.CardTitle .Category {
+    display: block;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    color: #d8f5e6;
+}
+.CardTitle h2 {
     margin: 0;
     font-size: 24px;
     font-weight: 700;
@@ -71,19 +82,164 @@ body * {
     text-align: left;
 }
 
-.RecipeCard .CardText {
+.CardText {
     flex-grow: 1;
-    padding: 10px 12px 14px;
+    padding: 10px 12px;
 }
-
-.RecipeCard .CardText p {
+.CardText p {
     margin: 0;
-    text-align: left;
     font-size: 17px;
     line-height: 1.4;
+    text-align: left;
 }
+
+.CardActions {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    padding: 0 12px 12px;
+}
+.CardActions form {
+    margin: 0;
+}
+
+/* ---------- Buttons and links ---------- */
+.RecipeLink {
+    padding: 4px 12px;
+
+    border: 2px solid green;
+    border-radius: 3px;
+    background-color: seagreen;
+
+    color: black;
+    font-size: 18px;
+    text-decoration: none;
+}
+.RecipeLink:hover {
+    background-color: green;
+    color: white;
+}
+
+.FavButton {
+    padding: 4px 12px;
+
+    border: none;
+    border-radius: 3px;
+    background-color: #b0305c;
+
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+}
+.FavButton:hover {
+    background-color: #8b1a3d;
+}
+.FavButton.is-favorited {
+    background-color: #8b1a3d;
+}
+.FavButton.is-favorited:hover {
+    background-color: #5c0f27;
+}
+
+.PrimaryButton {
+    padding: 16px 32px;
+
+    border: none;
+    border-radius: 3px;
+    background-color: green;
+
+    color: white;
+    font-size: 18px;
+    cursor: pointer;
+}
+.PrimaryButton:hover {
+    background-color: seagreen;
+}
+
+/* ---------- Favorites ---------- */
+.Favorites {
+    margin: 30px 0;
+}
+.FavoritesHeader {
+    max-width: 400px;
+    margin: 0 auto 16px;
+    padding: 4px;
+
+    border: 4px solid #ffe4c4;
+    border-radius: 10px;
+    background-color: #fff3e0;
+
+    text-align: center;
+}
+.FavGrid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+    gap: 20px;
+    padding: 20px;
+
+    border: 6px solid #ffe4c4;
+    border-radius: 25px;
+    background-color: #fff3e0;
+}
+.FavGrid .CardImage img {
+    height: 160px;
+}
+.EmptyNote {
+    padding: 20px;
+    text-align: center;
+}
+
+/* ---------- Busy state while the JavaScript talks to the server ---------- */
+.FavButton:disabled,
+.PrimaryButton:disabled {
+    opacity: 0.6;
+    cursor: wait;
+}
+#noticeArea {
+    min-height: 2.5em;
+}
+
+/* ---------- Keyboard focus ---------- */
+.RecipeLink:focus-visible,
+.FavButton:focus-visible,
+.PrimaryButton:focus-visible,
+.EmptyNote a:focus-visible {
+    outline: 3px solid #1a4fd6;
+    outline-offset: 2px;
+}
+
+/* ---------- Footer ---------- */
+.MedFooter {
+    margin-top: 20px;
+    padding: 12px;
+    background-color: #1f6f43;
+    color: white;
+    text-align: center;
+}
+.MedFooter p {
+    margin: 0;
+}
+
+/* ---------- Login badge (output_username) ---------- */
+.login_status {
+    position: absolute;
+    inset-inline-start: 90%;
+    inset-block-start: 10%;
+
+    padding: 4px;
+    border: 3px solid darkgreen;
+    border-radius: 4px;
+    background-color: #1f6f43;
+
+    font-family: "Huninn", sans-serif;
+    color: white;
+    z-index: 999;
+}
+
+/* ---------- Small screens ---------- */
 @media (max-width: 800px) {
-    .Information.RecipeGrid {
+    .CardContainer {
         grid-template-columns: 1fr;
     }
 }
