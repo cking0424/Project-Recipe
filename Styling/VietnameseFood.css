@@ -334,3 +334,15 @@
 #Favorited:hover {
     background-color: pink;
 }
+
+/* ---------- Footer ---------- */
+.VietFooter {
+    margin-top: 20px;
+    padding: 12px;
+    background-color: #1f6f43;
+    color: white;
+    text-align: center;
+}
+.VietFooter p {
+    margin: 0;
+}
