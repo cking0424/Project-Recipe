@@ -107,6 +107,7 @@
             }
             ?>
             <form class="Favorite" action="../includes/main/fav-inc.php" method="post">
+                    <input type="hidden" name="header" value="../../Main/American.php?favorite=success">
                     <input type="hidden" name="fav" value="main">
                     <button id="<?php render_fav_already()?>"><?php render_fav_already(); unset_favorite_already();?></button><br>
             </form>
@@ -129,6 +130,7 @@
             }
             ?>
             <form class="Favorite" action="../includes/main/fav-inc.php" method="post">
+                    <input type="hidden" name="header" value="../../Main/American.php?favorite=success">
                     <input type="hidden" name="fav" value="side">
                     <button id="<?php render_fav_already()?>"><?php render_fav_already(); unset_favorite_already();?></button><br>
             </form>
@@ -151,6 +153,7 @@
             }
             ?>
             <form class="Favorite" action="../includes/main/fav-inc.php" method="post">
+                    <input type="hidden" name="header" value="../../Main/American.php?favorite=success">
                     <input type="hidden" name="fav" value="drink">
                     <button id="<?php render_fav_already()?>" name="Favorite_Side" value="Side"><?php render_fav_already(); unset_favorite_already();?></button><br>
             </form>
