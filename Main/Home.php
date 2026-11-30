@@ -26,7 +26,7 @@ require_once '../includes/login/login_view-inc.php';
 
         <div class="TopNav">
             <div><img src="../Images/logo.png" width="50%"></div>
-            <div><h1 class="sofia">SnapGredients</h1></div>
+            <div><h1 class="sofia">DinnerSlots</h1></div>
             <div href="N/A">
                 <a class="huninn" id="NavHome" href="Home.php"><span class="stretch">Home</span></a>
             </div>
