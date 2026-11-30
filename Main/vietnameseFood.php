@@ -115,8 +115,9 @@
             
             <div class="container">
                 <h4 class="chewy"><b><?= $mainCourse?></b></h4>
-                <p class="huninn"><?= $mainDesc?></p>
                 <a class="huninn" href="<?= $mainLink ?>">Link</a>
+                <p class="huninn"><?= $mainDesc?></p>
+                
             </div>
         </div>
 
@@ -137,8 +138,9 @@
 
             <div class="container">
                 <h4 class="chewy"><b><?= $side?></b></h4>
-                <p class="huninn"><?= $sideDesc?></p>
                 <a class="huninn" href="<?= $sideLink ?>">Link</a>
+                <p class="huninn"><?= $sideDesc?></p>
+                
             </div>
         </div>
         
@@ -159,8 +161,8 @@
 
             <div class="container">
                 <h4 class="chewy"><b><?= $drink?></b></h4>
-                <p class="huninn"><?= $drinkDesc?></p>
                 <a class="huninn" href="<?= $drinkLink ?>">Link</a>
+                <p class="huninn"><?= $drinkDesc?></p>
             </div>
         </div>
 
