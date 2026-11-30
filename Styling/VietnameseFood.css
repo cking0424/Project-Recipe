@@ -109,7 +109,7 @@
 }
 .container p {
     position: relative;
-    inset-block-start: -42.5%;
+    inset-block-start: -82px;
     text-align: left;
 
     max-height: 70%;
@@ -119,7 +119,7 @@
 }
 .container a {
     position: relative;
-    inset-block-start: -330px;
+    inset-block-start: -295px;
 
     margin-left: -0.15%;
 
