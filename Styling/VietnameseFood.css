@@ -5,13 +5,15 @@
     display: grid;
     justify-content: center;
 
-    min-width: 1600px;
+    min-width: 1000px;
 
-    grid-template-columns: 0.20fr 0.20fr 0.20fr 0.20fr 0.20fr;
+    grid-template-columns: 0.33fr 0.33fr 0.33fr;
     grid-template-rows: 100px 100px 100px;
     column-gap: 10px;
     row-gap: 10px;
 
+    margin-left: 20%;
+    margin-right: 20%;
     padding-top: 10px;
 
     border: 10px solid green;
@@ -36,28 +38,28 @@
     grid-row-start: 1;
     grid-row-end: 4;
 
-    grid-column-start: 2;
+    grid-column-start: 1;
 }
 .CardContainer > div:nth-child(2) {
     background-color: seagreen;
     grid-row-start: 1;
     grid-row-end: 4;
     
-    grid-column-start: 3;
+    grid-column-start: 2;
 }
 .CardContainer > div:nth-child(3) {
     background-color: seagreen;
     grid-row-start: 1;
     grid-row-end: 4;
 
-    grid-column-start: 4;
+    grid-column-start: 3;
 }
 .CardContainer > div:nth-child(4) {
     grid-row-start: 4;
     grid-row-end: 5;
 
     grid-column-start: 3;
-    grid-column-end: 4;
+    grid-column-end: 2;
 
     border: 0px transparent;
 }
