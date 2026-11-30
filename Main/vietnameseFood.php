@@ -47,6 +47,8 @@
 <!DOCTYPE html>
 <head>
     <html lang="en">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <!--STYLESHEETS-->
     <link href="../Styling/VietnameseFood.css" rel="stylesheet">
     <link href="../Styling/topnav.css" rel="Stylesheet">
