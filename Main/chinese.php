@@ -77,8 +77,8 @@
     <br>
 
     <main>
-    <h1>Recommended Dinner</h1>
-    <p>Try one of these chinese food ideas</p>
+    <h1 class="sofia">Recommended Dinner</h1>
+    <p class="huninn">Try one of these chinese food ideas</p>
 
     <section class="Information RecipeGrid" aria-label="Recommended recipe ideas">
         <?php foreach ($cards as $card): ?>
@@ -97,7 +97,7 @@
 
     <!-- Submitting back to this page makes fullRandomizer() pick new dishes -->
     <form action="chinese.php" method="post">
-        <button id="generate">Generate</button>
+        <button id="generate" class="huninn">Generate</button>
     </form>
     </main>
 </body>
