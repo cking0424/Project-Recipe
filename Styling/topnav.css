@@ -140,3 +140,22 @@ span.stretch2 {
     0% {background-color: seagreen; color: black;}
     100% {background-color: green; color: white;}
 }
+
+/*Styling for login status*/
+.login_status {
+    position: absolute;
+    inset-inline-start: 90%;
+    inset-block-start: 10%;
+
+    padding: 4px;
+    border: 3px solid darkgreen;
+    border-radius: 4px;
+    background-color: seagreen;
+
+    font-family: "Huninn", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    color: white;
+
+    z-index: 999;
+}
