@@ -5,6 +5,7 @@ if ($_SERVER["REQUEST_METHOD"] === "POST") {
     
     try {
         $favorite = $_POST["fav"];
+        $returnLink = $_POST["header"];
 
         require_once '../dbh-inc.php';
         require_once '../config.php';
@@ -33,7 +34,7 @@ if ($_SERVER["REQUEST_METHOD"] === "POST") {
         if ($errors) {
             $_SESSION['errors_favorite'] = $errors;
 
-            header("Location: ../../Main/vietnameseFood.php");
+            header("Location: $returnLink");
             die();
         }
 
@@ -46,7 +47,7 @@ if ($_SERVER["REQUEST_METHOD"] === "POST") {
 
         set_user_favorite($pdo, $infoPacket);
 
-        header("Location: ../../Main/vietnameseFood.php?favorite=success");
+        header("Location: $returnLink");
 
         $pdo = null;
         $stmt = null;
@@ -56,6 +57,6 @@ if ($_SERVER["REQUEST_METHOD"] === "POST") {
     }
     
 } else {
-    header("Location: ../../Main/vietnameseFood.php");
+    header("Location: ../../Main/Home.php");
     die();
 }
