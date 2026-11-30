@@ -6,6 +6,8 @@ require_once '../includes/login/login_view-inc.php';
 
 <!DOCTYPE html>
 <html lang="en">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 <!--STYLESHEETS-->
 <link href="../Styling/Home.css" rel="Stylesheet">
 <link href="../Styling/topnav.css" rel="Stylesheet">
